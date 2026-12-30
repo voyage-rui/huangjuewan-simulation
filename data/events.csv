@@ -1,0 +1,4 @@
+event,sim_time_s,signal
+stopped,6.33,green
+path_clear,7.42,green
+restarted,9.10,green
